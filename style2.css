@@ -1,0 +1,191 @@
+/*
+Name: Harsh Kumar
+Roll No: 2502901520150
+Date: 11/06/26
+*/
+
+/* BODY */
+
+body{
+
+    font-family: Arial, sans-serif;
+
+    font-size: 20px;
+
+    background-color: #f4f4f4;
+
+    color: #222222;
+
+}
+
+/* HEADER */
+
+header{
+
+    background-color: #1e3a8a;
+
+    color: white;
+
+    font-size: 26px;
+
+    font-family: Verdana, sans-serif;
+
+}
+
+/* HEADER HEADING */
+
+h1{
+
+    font-size: 50px;
+
+    color: white;
+
+    font-family: Georgia, serif;
+
+}
+
+/* HEADER PARAGRAPH */
+
+header p{
+
+    font-size: 22px;
+
+    color: #dbeafe;
+
+}
+
+/* NAVIGATION */
+
+nav{
+
+    background-color: #2563eb;
+
+    font-size: 22px;
+
+    font-family: Arial, sans-serif;
+
+}
+
+/* NAV LINKS */
+
+nav a{
+
+    color: white;
+
+    font-size: 22px;
+
+    font-family: Verdana, sans-serif;
+
+}
+
+/* SECTIONS */
+
+section{
+
+    background-color: white;
+
+    font-size: 20px;
+
+    font-family: Arial, sans-serif;
+
+}
+
+/* HEADINGS */
+
+h2{
+
+    color: #1e3a8a;
+
+    font-size: 36px;
+
+    font-family: Georgia, serif;
+
+}
+
+/* PRODUCT CARD */
+
+.card{
+
+    background-color: #e0f2fe;
+
+    font-size: 20px;
+
+    font-family: Arial, sans-serif;
+
+}
+
+/* PRODUCT TITLE */
+
+.title{
+
+    color: #1e3a8a;
+
+    font-size: 30px;
+
+    font-family: Verdana, sans-serif;
+
+}
+
+/* PRODUCT PRICE */
+
+.price{
+
+    color: green;
+
+    font-size: 26px;
+
+    font-family: Georgia, serif;
+
+}
+
+/* IMAGE */
+
+img{
+
+    background-color: #d1d5db;
+
+}
+
+/* LIST */
+
+ul{
+
+    font-size: 20px;
+
+    color: #333333;
+
+}
+
+/* LIST ITEMS */
+
+li{
+
+    font-size: 20px;
+
+    color: #444444;
+
+}
+
+/* PARAGRAPH */
+
+p{
+
+    font-size: 20px;
+
+    color: #333333;
+
+}
+
+/* FOOTER */
+
+footer{
+
+    background-color: #1e3a8a;
+
+    color: white;
+
+    font-size: 18px;
+
+    font-family: Verdana, sans-serif;
+
+}
